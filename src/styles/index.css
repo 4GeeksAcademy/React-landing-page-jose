@@ -1,11 +1,18 @@
-/* 
+footer{
+  color: #fff !important; /* white text */
+  background-color: #000 !important; /* black background */
+}
+navbar-brand, .nav-link {
+  color: #fff !important; /* white text */
+}
+body {
+  background-color: #000; /* black */
+  color: #fff; /* optional: white text for contrast */
+  margin: auto;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  width: 100%;
+  height 100vh;
+ 
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
-
-*/
